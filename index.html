@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Restro - Welcome to Our Restaurant</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">Restro where flavor meets comfort....!!</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="nav-toggle" aria-label="toggle navigation">
+                    &#9776;
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h2>Welcome to Relax Restro </h2>
+            <p>Delicious food, cozy atmosphere, and great service.</p>
+            <a href="#menu" class="btn">Explore Our Menu</a>
+        </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <h2>Our Menu</h2>
+            <div class="menu-items">
+                <article class="menu-item">
+                    <h3>Margherita Pizza</h3>
+                    <p>Classic pizza with fresh tomatoes, mozzarella, and basil.</p>
+                    <span class="price">299</span>
+                </article>
+                <article class="menu-item">
+                    <h3>Caesar Salad</h3>
+                    <p>Crisp romaine lettuce with Caesar dressing and croutons.</p>
+                    <span class="price">99</span>
+                </article>
+                <article class="menu-item">
+                    <h3>Grilled Salmon</h3>
+                    <p>Fresh salmon grilled to perfection with lemon butter sauce.</p>
+                    <span class="price">118</span>
+                </article>
+                <article class="menu-item">
+                    <h3>Paneer Grilled Sandwiches</h3>
+                    <p>Delicious grilled sandwiches with spiced paneer filling.</p>
+                    <span class="price">130</span>
+                </article>
+                <article class="menu-item">
+                    <h3>Veg Burger</h3>
+                    <p>Juicy vegetarian burger with fresh lettuce and tomato.</p>
+                    <span class="price">100</span>
+                </article>
+                <article class="menu-item">
+                    <h3>Non-Veg Burger</h3>
+                    <p>Grilled chicken burger with special sauce and pickles.</p>
+                    <span class="price">105</span>
+                </article>
+                <article class="menu-item">
+                    <h3>Sushi</h3>
+                    <p>Assorted fresh sushi rolls with wasabi and soy sauce.</p>
+                    <span class="price">129</span>
+                </article>
+                <article class="menu-item">
+                    <h3>Tacos</h3>
+                    <p>Soft tacos filled with seasoned meat and fresh veggies.</p>
+                    <span class="price">69</span>
+                </article>
+                <article class="menu-item">
+                    <h3>Finger Ships</h3>
+                    <p>Crispy golden finger chips served with ketchup.</p>
+                    <span class="price">59</span>
+                </article>
+                <article class="menu-item">
+                    <h3>Buttermilk</h3>
+                    <p>Refreshing traditional buttermilk drink.</p>
+                    <span class="price">29</span>
+                </article>
+                <article class="menu-item">
+                    <h3>Cold Drinks</h3>
+                    <p>Assorted chilled soft drinks.</p>
+                    <span class="price">20,70</span>
+                </article>
+                <article class="menu-item">
+                    <h3>Tea</h3>
+                    <p>Hot brewed tea with milk and spices.</p>
+                    <span class="price">20</span>
+                </article>
+                <article class="menu-item">
+                    <h3>Coffee</h3>
+                    <p>Freshly brewed coffee served hot.</p>
+                    <span class="price">25</span>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>At Restro, we are passionate about serving delicious food made from the freshest ingredients. Our cozy atmosphere and friendly staff make every visit special.</p>
+        </div>
+    </section>
+
+    <section id="dining" class="dining-section">
+        <div class="container">
+            <h2>Dining Options</h2>
+            <p>Enjoy our cozy indoor seating, beautiful outdoor patio, and private dining rooms for special occasions.</p>
+        </div>
+    </section>
+
+    
+
+    <section id="reservation" class="reservation-section">
+        <div class="container">
+            <h2>Make a Reservation</h2>
+            <form id="reservation-form">
+                <label for="res-name">Name</label>
+                <input type="text" id="res-name" name="res-name" required />
+
+                <label for="res-email">Email</label>
+                <input type="email" id="res-email" name="res-email" required />
+
+                <label for="res-date">Date</label>
+                <input type="date" id="res-date" name="res-date" required />
+
+                <label for="res-time">Time</label>
+                <input type="time" id="res-time" name="res-time" required />
+
+                <label for="res-members">Number of Members</label>
+                <input type="number" id="res-members" name="res-members" min="1" required />
+
+                <label for="res-group">Group Type</label>
+                <select id="res-group" name="res-group" required>
+                    <option value="">Select</option>
+                    <option value="family">Family</option>
+                    <option value="friends">Friends</option>
+                </select>
+
+                <button type="submit" class="btn">Reserve Now</button>
+            </form>
+        </div>
+    </section>
+     <section id="delivery" class="delivery-section">
+        <div class="container">
+            <h2>Home Delivery</h2>
+            <p>Get your favorite meals delivered hot and fresh right to your doorstep with our reliable home delivery service.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <form id="contact-form">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required />
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required />
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Restro. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
